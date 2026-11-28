@@ -145,7 +145,8 @@
  "_turnos": {
   "2026-11-28": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -272,20 +273,21 @@
   "threads": "18135694882592463"
  },
  "anuncio-marido.jpg": {
-  "id": "18116554301121844",
-  "em": "2026-10-26T22:39:14.980Z",
+  "id": "18098760233679095",
+  "em": "2026-11-28T17:08:26.608Z",
   "tipo": "FEED",
   "hash": "f6dc558595d1a996673bbbac8c45f173fd37c571",
   "tema": "#marido-de-aluguel",
-  "threads": "18044935799824285"
+  "vezes": 2,
+  "threads": "18095225708676924"
  },
  "story-anuncio-frete.jpg": {
-  "id": "18102701357410134",
-  "em": "2026-11-08T12:37:57.537Z",
+  "id": "18117873481865537",
+  "em": "2026-11-28T17:12:38.135Z",
   "tipo": "STORIES",
   "hash": "3ba79968055ff2802a791b7589d2266b55504aed",
   "tema": "#frete-e-carreto",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-celular.jpg": {
   "id": "18344867044268180",
