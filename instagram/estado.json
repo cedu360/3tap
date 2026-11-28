@@ -147,7 +147,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -707,11 +708,12 @@
   "threads": "18121415453067961"
  },
  "story-anuncio-g-soldador-202611081713.jpg": {
-  "id": "18079069793448833",
-  "em": "2026-11-08T22:43:00.887Z",
+  "id": "18173681374503796",
+  "em": "2026-11-28T22:42:08.577Z",
   "tipo": "STORIES",
   "hash": "fabf8b4aceb90607ac6fb56240b25d1f126a749c",
-  "tema": "#soldador"
+  "tema": "#soldador",
+  "vezes": 2
  },
  "anuncio-g-instalador-202611031714.jpg": {
   "id": "18414904282090805",
@@ -1140,5 +1142,13 @@
   "tipo": "STORIES",
   "hash": "492a62ad8a424f548e9475503a6e37f98b0e1a17",
   "tema": "#instalador"
+ },
+ "anuncio-g-garcom-202611251712.jpg": {
+  "id": "17919655737552869",
+  "em": "2026-11-28T22:37:56.375Z",
+  "tipo": "FEED",
+  "hash": "89f6a57f48477e66aabdd5f93ce1b6dab2d7b980",
+  "tema": "#garcom",
+  "threads": "18130662286926210"
  }
 }
