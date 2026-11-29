@@ -145,7 +145,8 @@
  "_turnos": {
   "2026-11-29": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -306,12 +307,13 @@
   "threads": "18111167210308993"
  },
  "canva/antes-depois-jardim.jpg": {
-  "id": "18093080237678620",
-  "em": "2026-10-27T17:09:42.809Z",
+  "id": "18055195238815924",
+  "em": "2026-11-29T17:08:35.743Z",
   "tipo": "FEED",
   "hash": "e72f38b16bf8e89b34f5378af2bd396ccaa8adb8",
   "tema": "#jardineiro",
-  "threads": "17976140601155050"
+  "vezes": 2,
+  "threads": "18111872453212353"
  },
  "reel-rw-frete.mp4": {
   "id": "17936022891146852",
@@ -1162,5 +1164,12 @@
   "tipo": "STORIES",
   "hash": "3510ab1afac53977dd70e58e13a0162ffb491515",
   "tema": "#instalacao-de-tv"
+ },
+ "story-anuncio-g-desentupidor-202611282242.jpg": {
+  "id": "18063245753560720",
+  "em": "2026-11-29T17:12:45.646Z",
+  "tipo": "STORIES",
+  "hash": "9dad810a1af8986929c5ded82abfc245148ac30b",
+  "tema": "#desentupidor"
  }
 }
