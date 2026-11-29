@@ -143,12 +143,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-11-28": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-11-29": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1150,5 +1146,20 @@
   "hash": "89f6a57f48477e66aabdd5f93ce1b6dab2d7b980",
   "tema": "#garcom",
   "threads": "18130662286926210"
+ },
+ "anuncio-g-instalador-202611271713.jpg": {
+  "id": "18038236643665325",
+  "em": "2026-11-29T12:38:11.091Z",
+  "tipo": "FEED",
+  "hash": "e2c3114b2b87c516c8231003a1a89deef9b74c80",
+  "tema": "#instalador",
+  "threads": "18128644580474251"
+ },
+ "story-anuncio-g-instalacao-de-tv-202611271713.jpg": {
+  "id": "17891660181622942",
+  "em": "2026-11-29T12:42:20.902Z",
+  "tipo": "STORIES",
+  "hash": "3510ab1afac53977dd70e58e13a0162ffb491515",
+  "tema": "#instalacao-de-tv"
  }
 }
