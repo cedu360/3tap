@@ -146,7 +146,8 @@
   "2026-11-30": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -325,12 +326,13 @@
   "threads": "17982395310141335"
  },
  "reel-rw-jardineiro.mp4": {
-  "id": "18238081660319901",
-  "em": "2026-10-30T19:49:46.538Z",
+  "id": "18138855046657369",
+  "em": "2026-11-30T19:49:50.233Z",
   "tipo": "REELS",
   "hash": "5e02dfb66bc86d8e8fd4761c2d5f8996bac8c806",
   "tema": "#jardinagem",
-  "threads": "17994150552051484"
+  "vezes": 2,
+  "threads": "18129180736920826"
  },
  "reel-rw-manicure.mp4": {
   "id": "18133266073795556",
