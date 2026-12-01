@@ -145,7 +145,8 @@
  "_turnos": {
   "2026-12-01": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -451,12 +452,13 @@
   "vezes": 2
  },
  "anuncio-cabeleireiro.jpg": {
-  "id": "17985658118901217",
-  "em": "2026-10-31T12:39:16.912Z",
+  "id": "18138847717670551",
+  "em": "2026-12-01T17:07:55.667Z",
   "tipo": "FEED",
   "hash": "4397693a55870a99875a8144d5dc970e8ef293f0",
   "tema": "#cabeleireiro",
-  "threads": "18349882522253143"
+  "vezes": 2,
+  "threads": "18038811122888270"
  },
  "story-anuncio-vidraceiro.jpg": {
   "id": "18139505383669077",
@@ -754,11 +756,12 @@
   "threads": "18106901597370004"
  },
  "story-anuncio-g-churrasqueiro-202611091243.jpg": {
-  "id": "18379831567215275",
-  "em": "2026-11-09T17:13:55.978Z",
+  "id": "18148565761580887",
+  "em": "2026-12-01T17:12:08.907Z",
   "tipo": "STORIES",
   "hash": "81d0a6a54ca3da827a66e9fd5a84c849b95d6867",
-  "tema": "#churrasqueiro"
+  "tema": "#churrasqueiro",
+  "vezes": 2
  },
  "story-anuncio-g-personal-trainer-202611091243.jpg": {
   "id": "18138668197684661",
