@@ -147,7 +147,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -387,12 +388,12 @@
   "threads": "18017899865969069"
  },
  "story-anuncio-celular.jpg": {
-  "id": "17916181587536498",
-  "em": "2026-11-09T22:38:44.308Z",
+  "id": "17958657720320118",
+  "em": "2026-12-01T22:42:57.748Z",
   "tipo": "STORIES",
   "hash": "10fbcdf3f4c30f170a8550383cab3cc864189346",
   "tema": "#tecnico-de-celular",
-  "vezes": 2
+  "vezes": 3
  },
  "story-anuncio-jardineiro.jpg": {
   "id": "18358173091247990",
@@ -471,12 +472,13 @@
   "vezes": 2
  },
  "anuncio-passeador.jpg": {
-  "id": "18133129231893496",
-  "em": "2026-10-31T17:09:37.380Z",
+  "id": "17915800713577675",
+  "em": "2026-12-01T22:38:46.751Z",
   "tipo": "FEED",
   "hash": "184ece97f8729ac72c444325c4dc7418f13c5f0c",
   "tema": "#passeador-de-caes",
-  "threads": "18075449042756707"
+  "vezes": 2,
+  "threads": "17993109597105401"
  },
  "story-anuncio-dedetizacao.jpg": {
   "id": "18157782958524013",
