@@ -143,12 +143,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-01": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-02": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -489,12 +485,13 @@
   "vezes": 2
  },
  "anuncio-informatica.jpg": {
-  "id": "18192114709404846",
-  "em": "2026-11-01T12:38:19.778Z",
+  "id": "18124286707993003",
+  "em": "2026-12-02T12:38:23.138Z",
   "tipo": "FEED",
   "hash": "3331846d608dd2e8368cc6830ec36d2bb81aad32",
   "tema": "#tecnico-de-informatica",
-  "threads": "18134751703664536"
+  "vezes": 2,
+  "threads": "18118471403337086"
  },
  "story-anuncio-cuidador.jpg": {
   "id": "17979525627153535",
@@ -1208,5 +1205,12 @@
   "tipo": "STORIES",
   "hash": "3431f8d0c7fdfa3aaa17725461a9f2f98ac7588c",
   "tema": "#costureira"
+ },
+ "story-anuncio-g-limpeza-de-piscina-202611302242.jpg": {
+  "id": "18102921554386649",
+  "em": "2026-12-02T12:42:33.431Z",
+  "tipo": "STORIES",
+  "hash": "0dd827b503bafc24bd9bf3c1a4d7ad51415682fe",
+  "tema": "#limpeza-de-piscina"
  }
 }
