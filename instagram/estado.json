@@ -147,7 +147,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -448,12 +449,12 @@
   "threads": "18104484686417225"
  },
  "story-anuncio-informatica.jpg": {
-  "id": "18100408100682330",
-  "em": "2026-11-11T17:08:49.779Z",
+  "id": "18097690877189200",
+  "em": "2026-12-03T22:43:16.372Z",
   "tipo": "STORIES",
   "hash": "35938b520d08b4da1ed3933d0fa147036e68fed0",
   "tema": "#tecnico-de-informatica",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-cabeleireiro.jpg": {
   "id": "18138847717670551",
@@ -1221,5 +1222,13 @@
   "tipo": "STORIES",
   "hash": "0dd827b503bafc24bd9bf3c1a4d7ad51415682fe",
   "tema": "#limpeza-de-piscina"
+ },
+ "anuncio-g-passadeira-202611152242.jpg": {
+  "id": "18134607586842260",
+  "em": "2026-12-03T22:39:05.868Z",
+  "tipo": "FEED",
+  "hash": "19d520e7d8cd622f4842fe6d8cf58ac89a8bfb76",
+  "tema": "#passadeira",
+  "threads": "18035557037682132"
  }
 }
