@@ -145,7 +145,8 @@
  "_turnos": {
   "2026-12-04": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -265,12 +266,13 @@
   "threads": "18040587710900742"
  },
  "anuncio-frete.jpg": {
-  "id": "18029190635920687",
-  "em": "2026-11-02T17:09:11.560Z",
+  "id": "17949780177362456",
+  "em": "2026-12-04T17:08:08.807Z",
   "tipo": "FEED",
   "hash": "b11a4a6ad479465a840429b7ad97cebe1cde9167",
   "tema": "#frete-e-carreto",
-  "threads": "18135694882592463"
+  "vezes": 2,
+  "threads": "17973332051963358"
  },
  "anuncio-marido.jpg": {
   "id": "18098760233679095",
@@ -1235,5 +1237,12 @@
   "tipo": "FEED",
   "hash": "386e06f72af16030b564ed42062ad0cde81fe58b",
   "tema": "#dedetizacao"
+ },
+ "story-anuncio-g-marceneiro-202612041242.jpg": {
+  "id": "17913319176665106",
+  "em": "2026-12-04T17:12:15.042Z",
+  "tipo": "STORIES",
+  "hash": "8058d07be42747c0813a555d402d3a89a18509a8",
+  "tema": "#marceneiro"
  }
 }
