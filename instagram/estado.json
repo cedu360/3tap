@@ -147,7 +147,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -568,12 +569,13 @@
   "vezes": 2
  },
  "anuncio-mecanico.jpg": {
-  "id": "17936091411144519",
-  "em": "2026-11-02T22:38:27.879Z",
+  "id": "18078015134749937",
+  "em": "2026-12-04T22:38:35.400Z",
   "tipo": "FEED",
   "hash": "5b04d176c05e41ec528ccf5d7de98fbe17124e30",
   "tema": "#mecanico",
-  "threads": "18130819096885581"
+  "vezes": 2,
+  "threads": "17919389520515744"
  },
  "story-anuncio-aulas.jpg": {
   "id": "18105008567633545",
@@ -799,11 +801,12 @@
   "threads": "18123643900821904"
  },
  "story-anuncio-g-babysitter-202611112242.jpg": {
-  "id": "18042778868847029",
-  "em": "2026-11-12T12:42:42.413Z",
+  "id": "18139195618661759",
+  "em": "2026-12-04T22:42:52.158Z",
   "tipo": "STORIES",
   "hash": "38f80b29f25fc149a5a8402b31c5faa97eac6cd0",
-  "tema": "#babysitter"
+  "tema": "#babysitter",
+  "vezes": 2
  },
  "anuncio-g-cozinheira-202611051243.jpg": {
   "id": "18172065316465097",
