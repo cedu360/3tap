@@ -143,12 +143,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-03": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-04": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -466,12 +462,12 @@
   "threads": "18038811122888270"
  },
  "story-anuncio-vidraceiro.jpg": {
-  "id": "18139505383669077",
-  "em": "2026-11-11T22:42:38.096Z",
+  "id": "18081648944431468",
+  "em": "2026-12-04T12:42:17.377Z",
   "tipo": "STORIES",
   "hash": "91359bfc7181ef0621b2634d34bce6833d630a96",
   "tema": "#vidraceiro",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-passeador.jpg": {
   "id": "17915800713577675",
@@ -1230,5 +1226,12 @@
   "hash": "19d520e7d8cd622f4842fe6d8cf58ac89a8bfb76",
   "tema": "#passadeira",
   "threads": "18035557037682132"
+ },
+ "anuncio-g-dedetizacao-202611251712.jpg": {
+  "id": "18122948956781077",
+  "em": "2026-12-04T12:38:06.235Z",
+  "tipo": "FEED",
+  "hash": "386e06f72af16030b564ed42062ad0cde81fe58b",
+  "tema": "#dedetizacao"
  }
 }
