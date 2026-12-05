@@ -143,12 +143,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-04": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-05": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -586,12 +582,13 @@
   "vezes": 2
  },
  "anuncio-desentupidor.jpg": {
-  "id": "18121575763924325",
-  "em": "2026-11-03T17:10:00.306Z",
+  "id": "18131076395476810",
+  "em": "2026-12-05T12:38:59.493Z",
   "tipo": "FEED",
   "hash": "5a9a9d34a4b2b83cacfbccb5f8cf6f29386445c6",
   "tema": "#desentupidor",
-  "threads": "18121056295969614"
+  "vezes": 2,
+  "threads": "18104061755437025"
  },
  "story-anuncio-estofados.jpg": {
   "id": "18103848281398225",
@@ -1248,5 +1245,12 @@
   "tipo": "STORIES",
   "hash": "8058d07be42747c0813a555d402d3a89a18509a8",
   "tema": "#marceneiro"
+ },
+ "story-anuncio-g-passadeira-202612041242.jpg": {
+  "id": "18135690247829766",
+  "em": "2026-12-05T12:43:11.993Z",
+  "tipo": "STORIES",
+  "hash": "06a52f7c6d558e45703e034b9976c136643e27c2",
+  "tema": "#passadeira"
  }
 }
