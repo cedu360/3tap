@@ -145,7 +145,8 @@
  "_turnos": {
   "2026-12-05": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -482,12 +483,12 @@
   "threads": "17993109597105401"
  },
  "story-anuncio-dedetizacao.jpg": {
-  "id": "18157782958524013",
-  "em": "2026-11-12T17:12:01.780Z",
+  "id": "18034598237862394",
+  "em": "2026-12-05T17:12:15.626Z",
   "tipo": "STORIES",
   "hash": "4090307d88436c9230ed9c73525b72d2fd33048d",
   "tema": "#dedetizacao",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-informatica.jpg": {
   "id": "18124286707993003",
@@ -616,12 +617,13 @@
   "vezes": 2
  },
  "anuncio-serralheiro.jpg": {
-  "id": "18121655492326601",
-  "em": "2026-11-04T17:08:35.618Z",
+  "id": "18656760994002904",
+  "em": "2026-12-05T17:08:04.112Z",
   "tipo": "FEED",
   "hash": "61d398e3a01ee55c326309fbb575730b5cd2bd02",
   "tema": "#serralheiro",
-  "threads": "18095237735663663"
+  "vezes": 2,
+  "threads": "18137139190665307"
  },
  "story-anuncio-g-marceneiro-202611041712.jpg": {
   "id": "18120507269593598",
