@@ -67,12 +67,13 @@
   "vezes": 3
  },
  "anuncio-prestador.jpg": {
-  "id": "18000009098828758",
-  "em": "2026-11-04T22:38:09.691Z",
+  "id": "17941766508405754",
+  "em": "2026-12-05T22:39:27.916Z",
   "tipo": "FEED",
   "hash": "747b305dba19df58c44e918c1b0d47ffa1d2589b",
   "tema": "#pedreiro",
-  "threads": "18127094308918333"
+  "vezes": 2,
+  "threads": "18064936586549414"
  },
  "anuncio-montador.jpg": {
   "id": "18109068158305840",
@@ -147,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -828,11 +830,12 @@
   "threads": "17914839636488520"
  },
  "story-anuncio-g-costureira-202611121712.jpg": {
-  "id": "18360065692170154",
-  "em": "2026-11-12T22:42:06.829Z",
+  "id": "18104102279400802",
+  "em": "2026-12-05T22:43:39.807Z",
   "tipo": "STORIES",
   "hash": "e55580e8cc66882bfce1dc8a187d410bc2051275",
-  "tema": "#costureira"
+  "tema": "#costureira",
+  "vezes": 2
  },
  "story-anuncio-g-lavagem-de-carro-202611112242.jpg": {
   "id": "17931215676181461",
