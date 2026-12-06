@@ -147,7 +147,8 @@
   "2026-12-06": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -686,12 +687,13 @@
   "threads": "18102081101357814"
  },
  "reel-voz-pedido.mp4": {
-  "id": "18104097842552853",
-  "em": "2026-11-06T14:49:38.591Z",
+  "id": "18104454359421804",
+  "em": "2026-12-06T19:49:13.765Z",
   "tipo": "REELS",
   "hash": "022b1b89ac7f740e2b30865c46d34dafa1ca078e",
   "tema": "#pedidounico",
-  "threads": "18137655863499747"
+  "vezes": 2,
+  "threads": "18195045484408284"
  },
  "story-anuncio-g-automotivo-202611041712.jpg": {
   "id": "18034712036685972",
