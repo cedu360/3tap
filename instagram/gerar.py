@@ -151,7 +151,7 @@ def foto_nova(nome, slug):
 if __name__ == "__main__":
     fila = json.load(open(os.path.join(AQUI, "fila.json")))
     estado = json.load(open(os.path.join(AQUI, "estado.json")))
-    livres = [x for x in fila if x["tipo"] == "FEED" and x.get("aprovado") and (x["arquivo"] not in estado or str(estado[x["arquivo"]].get("pulado", "")).startswith("legenda"))]
+    livres = [x for x in fila if x["tipo"] == "FEED" and x.get("aprovado") and not x.get("data") and (x["arquivo"] not in estado or str(estado[x["arquivo"]].get("pulado", "")).startswith("legenda"))]
     if len(livres) >= MINIMO and not TESTE: print(f"Fila com {len(livres)} fotos novas, nada a gerar"); sys.exit(0)
     LOGO = Image.open(os.path.join(KIT, "logo.png")).convert("RGBA"); LOGO.thumbnail((260, 96), Image.LANCZOS)
     usos = {s: sum(1 for x in fila if x.get("tema") == "#" + s) for s in PROFISSOES}

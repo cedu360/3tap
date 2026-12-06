@@ -8,6 +8,8 @@
 // legenda parecida com uma recente, ou mesmo tema (profissão) nas últimas 24 h. Segue para o próximo da fila.
 // Reaproveita: quando não há nada novo aprovado, repete o item aprovado publicado há mais tempo (no mínimo IG_RECICLAR_DIAS, padrão 30;
 // stories somem em 24 h, então voltam depois de IG_RECICLAR_STORIES_DIAS, padrão 5). Legenda parecida só adia (janela de 3 dias), não descarta.
+// Item com "data" (AAAA-MM-DD, Brasília) e "turno" só sai naquele dia e turno, na frente dos outros, e nunca é reaproveitado
+// (fila de 14 dias do Muse, importada por muse.py). Só confere se a imagem já saiu; legenda e tema não adiam o que tem data.
 // Só sai o que tem "aprovado": true na fila.json (peça revisada). Itens publicados ou descartados ficam em estado.json (IG_ESTADO) e nunca saem duas vezes.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -76,6 +78,7 @@ async function lerPerfil(eu) {
 }
 function motivoRepetido(it, h, recentes, reciclado = false) {
   if (!reciclado && Object.values(estado).some((e) => e.hash === h && !e.pulado)) return "mesma imagem já publicada";
+  if (it.data) return null;
   if (it.legenda && recentes.some((r) => Date.parse(r.em) > Date.now() - PARECIDA_DIAS && parecida(it.legenda, r.legenda))) return "legenda";
   const t = tema(it), limite = Date.now() - 86400e3;
   if (t && (recentes.some((r) => Date.parse(r.em) > limite && r.legenda.toLowerCase().includes(t)) ||
@@ -124,14 +127,14 @@ const args = process.argv.slice(2), teste = args.includes("--teste");
 const [a, b, c] = args.filter((x) => x !== "--teste");
 if (!token && !teste) { console.error("Falta IG_TOKEN"); process.exit(1); }
 const fila = JSON.parse(readFileSync(join(aqui, "fila.json"), "utf8"));
-let pedidos;
+let pedidos, turno = null;
 if (["FEED", "STORIES", "REELS"].includes(a) && b) pedidos = [{ avulso: { tipo: a, arquivo: b, legenda: c } }];
 else {
   const h = agoraBR.getUTCHours() + agoraBR.getUTCMinutes() / 60;
   // "auto" (agendamento de hora em hora): faz o último turno que já começou e ainda não saiu hoje.
   // O agendamento do GitHub atrasa ou pula horários; assim um atraso não perde o post nem posta duas vezes.
   const INICIO = { manha: 9.6, reel1: 11.75, tarde: 14.1, reel2: 16.75, noite: 19.6 };
-  let turno = a === "auto" ? Object.keys(INICIO).filter((t) => h >= INICIO[t]).pop() : a || (h < 11 ? "manha" : h < 13 ? "reel1" : h < 16 ? "tarde" : h < 19 ? "reel2" : "noite");
+  turno = a === "auto" ? Object.keys(INICIO).filter((t) => h >= INICIO[t]).pop() : a || (h < 11 ? "manha" : h < 13 ? "reel1" : h < 16 ? "tarde" : h < 19 ? "reel2" : "noite");
   if (a === "auto") {
     const feitos = estado._turnos?.[hojeBR] || [];
     if (!turno || feitos.includes(turno)) { console.log(`Nada a fazer agora (${turno || "antes do primeiro turno"}${turno ? " já saiu" : ""}).`); process.exit(0); }
@@ -152,7 +155,10 @@ for (const ped of pedidos) {
   if (it) it.hash = await hashDe(it.arquivo);
   else {
     if (hoje[ped.tipo] >= LIMITE[ped.tipo]) { console.log(`${ped.tipo}: já tem ${hoje[ped.tipo]} hoje no perfil, limite atingido.`); continue; }
-    for (const cand of fila.filter((x) => x.tipo === ped.tipo && x.aprovado && (!estado[x.arquivo] || String(estado[x.arquivo].pulado).startsWith("legenda")))) {
+    const noDia = (x) => !x.data || (x.data === hojeBR && (!x.turno || x.turno === turno));
+    const candidatos = fila.filter((x) => x.tipo === ped.tipo && x.aprovado && noDia(x) && (!estado[x.arquivo] || String(estado[x.arquivo].pulado).startsWith("legenda")))
+      .sort((x, y) => !!y.data - !!x.data); // o que tem data vai primeiro
+    for (const cand of candidatos) {
       const h = await hashDe(cand.arquivo), motivo = motivoRepetido(cand, h, recentes);
       if (!motivo) { it = { ...cand, hash: h }; break; }
       if (motivo === "tema") { console.log(`Adiado ${cand.arquivo}: tema ${tema(cand)} saiu nas últimas 24 h`); continue; }
@@ -161,7 +167,7 @@ for (const ped of pedidos) {
       if (!teste) { estado[cand.arquivo] = { pulado: motivo, em: new Date().toISOString() }; salvar(); }
     }
     if (!it) { // nada novo: reaproveita o aprovado que saiu há mais tempo
-      const velhos = fila.filter((x) => x.tipo === ped.tipo && x.aprovado && estado[x.arquivo]?.id && Date.now() - Date.parse(estado[x.arquivo].em) > (ped.tipo === "STORIES" ? RECICLAR_STORIES : RECICLAR))
+      const velhos = fila.filter((x) => x.tipo === ped.tipo && x.aprovado && !x.data && estado[x.arquivo]?.id && Date.now() - Date.parse(estado[x.arquivo].em) > (ped.tipo === "STORIES" ? RECICLAR_STORIES : RECICLAR))
         .sort((x, y) => Date.parse(estado[x.arquivo].em) - Date.parse(estado[y.arquivo].em));
       for (const cand of velhos) if (!motivoRepetido(cand, estado[cand.arquivo].hash, recentes, true)) { it = { ...cand, hash: estado[cand.arquivo].hash, vezes: (estado[cand.arquivo].vezes || 1) + 1 }; break; }
       if (it) console.log(`Reaproveitando ${it.arquivo} (vez ${it.vezes})`);
