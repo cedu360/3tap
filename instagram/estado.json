@@ -145,7 +145,8 @@
  },
  "_turnos": {
   "2026-12-06": [
-   "manha"
+   "manha",
+   "reel1"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -666,12 +667,13 @@
   "vezes": 2
  },
  "reel-voz-video.mp4": {
-  "id": "18113800742168822",
-  "em": "2026-11-05T19:49:10.459Z",
+  "id": "18116701442229028",
+  "em": "2026-12-06T14:49:22.711Z",
   "tipo": "REELS",
   "hash": "b56fc17d69c100da78765721d761dd80825593ae",
   "tema": "#vistoriavideo",
-  "threads": "18386363962235319"
+  "vezes": 2,
+  "threads": "18391745254232336"
  },
  "anuncio-g-garcom-202611051243.jpg": {
   "id": "18062160422558301",
