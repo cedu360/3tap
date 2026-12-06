@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-06": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -601,12 +602,13 @@
   "vezes": 2
  },
  "anuncio-g-passadeira-202611031714.jpg": {
-  "id": "17995448616103265",
-  "em": "2026-11-03T22:38:57.394Z",
+  "id": "18037273502911805",
+  "em": "2026-12-06T17:09:47.545Z",
   "tipo": "FEED",
   "hash": "4a1f9e232008a4c4398de2b37777abf6bf2fac04",
   "tema": "#passadeira",
-  "threads": "18115676557861062"
+  "vezes": 2,
+  "threads": "18158956066525642"
  },
  "story-anuncio-g-instalador-202611031714.jpg": {
   "id": "18126248263980043",
@@ -844,11 +846,12 @@
   "vezes": 2
  },
  "story-anuncio-g-soldador-202611121712.jpg": {
-  "id": "17998184985051456",
-  "em": "2026-11-13T17:07:54.463Z",
+  "id": "18101459504110981",
+  "em": "2026-12-06T17:13:58.778Z",
   "tipo": "STORIES",
   "hash": "eb1f6969f23ff2a78cb86d6d266b8794c38813ba",
-  "tema": "#soldador"
+  "tema": "#soldador",
+  "vezes": 2
  },
  "anuncio-g-costureira-202611121712.jpg": {
   "id": "18136533679667649",
