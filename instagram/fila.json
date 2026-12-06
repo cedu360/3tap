@@ -1688,5 +1688,155 @@
   "tema": "#passadeira",
   "aprovado": true,
   "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-07.jpg",
+  "legenda": "Estamos concentrando o 3Tap em Itabirito e região para fazer bem feito: profissional real, perto de você, com preço e agenda antes de contratar. Começamos por diarista, eletricista, encanador, reparos e beleza em casa. Precisa de um deles ou trabalha com um deles? O link está na bio.\n\n👉 Link na bio\n\n#Itabirito #3Tap",
+  "tema": "muse-2026-12-07",
+  "data": "2026-12-07",
+  "turno": "noite",
+  "aprovado": true,
+  "gerado": "muse"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-08.jpg",
+  "legenda": "Você coloca seus serviços, preço, região e agenda, e recebe pedidos perto de você. Sem pagar para aparecer. Quer ajuda para deixar o perfil completo? Chama no direct.\n\n👉 Mande TRABALHAR no direct\n\n#Itabirito #3Tap #TrabalheNo3Tap",
+  "tema": "muse-2026-12-08",
+  "data": "2026-12-08",
+  "turno": "noite",
+  "aprovado": true,
+  "gerado": "muse"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-09.jpg",
+  "legenda": "Este é [nome], [profissão] em [bairro]. Atende [região], com [serviço] a partir de [preço] e agenda pelo app. Você conversa, combina e paga protegido: o dinheiro só é liberado quando você confirma a conclusão.\n\n👉 Pedir pelo link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-09",
+  "data": "2026-12-09",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "preencher [bairro], [nome], [preço], [profissão], [região], [serviço]"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-10.jpg",
+  "legenda": "Veja diaristas perto de você, preço inicial e horários reais para deixar a casa pronta para as festas. Escolha o dia, combine pelo chat e pague protegido pelo app.\n\n👉 Ver horários no link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-10",
+  "data": "2026-12-10",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "Só divulgar se houver agenda real"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-11.jpg",
+  "legenda": "Prateleira, torneira, porta, tomada: manda foto do problema, recebe o preço e só contrata se fizer sentido. Em Itabirito e região, pelo 3Tap.\n\n👉 Mandar foto pelo link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-11",
+  "data": "2026-12-11",
+  "turno": "noite",
+  "aprovado": true,
+  "gerado": "muse",
+  "obs": "No plano era reel; sai como foto até existir o vídeo real."
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-12.jpg",
+  "legenda": "Hoje quem está disponível para urgência é: [categorias e nomes confirmados]. Chame pelo app e acompanhe a chegada. Se não houver ninguém na sua categoria, o app amplia a busca e avisa.\n\n👉 Chamar pelo link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-12",
+  "data": "2026-12-12",
+  "turno": "manha",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "preencher [categorias e nomes confirmados]; Confirmar disponibilidade na manhã do dia; não publicar sem confirmação"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-13.jpg",
+  "legenda": "Nesta semana, [serviço] foi concluído em [bairro] por [profissional]. Avaliação no 3Tap só vem de quem contratou e pagou pelo app. É assim que a reputação nasce: serviço real, não promessa.\n\n👉 Contratar ou trabalhar pelo link na bio\n\n#Itabirito #3Tap",
+  "tema": "muse-2026-12-13",
+  "data": "2026-12-13",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "preencher [bairro], [profissional], [serviço]; Usar somente caso real e autorizado"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-14.jpg",
+  "legenda": "Sem fila e sem sair de casa: veja manicures perto de você, preço e horários reais desta semana. Combine pelo chat e pague protegido pelo app.\n\n👉 Ver horários no link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-14",
+  "data": "2026-12-14",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "Só divulgar horários que existirem"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-15.jpg",
+  "legenda": "O cliente descreve o problema, o profissional responde com preço, o pagamento fica guardado e só é liberado depois da confirmação. Simples para quem contrata, claro para quem trabalha.\n\n👉 Link na bio\n\n#Itabirito #3Tap",
+  "tema": "muse-2026-12-15",
+  "data": "2026-12-15",
+  "turno": "noite",
+  "aprovado": true,
+  "gerado": "muse",
+  "obs": "No plano era reel; sai como foto até existir o vídeo real."
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-16.jpg",
+  "legenda": "Estamos formando uma rede local de parceiros e profissionais para você encontrar ajuda perto de casa, com preço e agenda antes de contratar. Comércio local forte é cidade forte.\n\n👉 Indicar ou cadastrar pelo link na bio\n\n#Itabirito #3Tap",
+  "tema": "muse-2026-12-16",
+  "data": "2026-12-16",
+  "turno": "noite",
+  "aprovado": true,
+  "gerado": "muse"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-17.jpg",
+  "legenda": "Estamos recebendo procura por [categoria] e queremos mais profissionais bons na base local. Cadastro grátis, seus preços, sua agenda e pedidos no seu raio. Chama no direct que ajudamos a completar o perfil.\n\n👉 Mande TRABALHAR no direct\n\n#Itabirito #3Tap #TrabalheNo3Tap",
+  "tema": "muse-2026-12-17",
+  "data": "2026-12-17",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "preencher [categoria]; Usar apenas categoria com procura real observada"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-18.jpg",
+  "legenda": "Limpeza, beleza e reparos com horários reais em Itabirito: [resumo confirmado da agenda]. Escolha, combine pelo chat e pague protegido pelo app.\n\n👉 Reservar pelo link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-18",
+  "data": "2026-12-18",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "preencher [resumo confirmado da agenda]; Atualizar a agenda no dia da publicação"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-19.jpg",
+  "legenda": "No 3Tap, você paga por Pix dentro do pedido e o valor fica guardado até você confirmar que o serviço foi concluído. E só avalia quem contratou de verdade.\n\n👉 Contratar pelo link na bio\n\n#Itabirito #3Tap #ServiçosPertoDeVocê",
+  "tema": "muse-2026-12-19",
+  "data": "2026-12-19",
+  "turno": "noite",
+  "aprovado": true,
+  "gerado": "muse"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "muse-2026-12-20.jpg",
+  "legenda": "Fechamos a quinzena com [número] profissionais ativos nas categorias âncora e [número] serviços concluídos. Obrigado a quem contratou, trabalhou e indicou. Seguimos enchendo a base local, categoria por categoria, sem prometer o que ainda não existe.\n\n👉 Link na bio\n\n#Itabirito #3Tap",
+  "tema": "muse-2026-12-20",
+  "data": "2026-12-20",
+  "turno": "noite",
+  "aprovado": false,
+  "gerado": "muse",
+  "falta": "preencher [número]; Preencher somente com números reais do período"
  }
 ]
