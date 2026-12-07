@@ -147,7 +147,8 @@
   "2026-12-07": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -720,12 +721,13 @@
   "vezes": 2
  },
  "reel-voz-prestador.mp4": {
-  "id": "17868286656675427",
-  "em": "2026-11-07T14:51:03.653Z",
+  "id": "18142874158731566",
+  "em": "2026-12-07T19:49:26.329Z",
   "tipo": "REELS",
   "hash": "e624f8c74dba226f3914b0c72cdb436588b2e84b",
   "tema": "#prestador-voz",
-  "threads": "17933296338166511"
+  "vezes": 2,
+  "threads": "18132355822880735"
  },
  "anuncio-g-marceneiro-202611041712.jpg": {
   "id": "18342962077275383",
