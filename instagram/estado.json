@@ -144,12 +144,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-06": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-07": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -520,12 +516,12 @@
   "threads": "18119053799201408"
  },
  "story-anuncio-piscina.jpg": {
-  "id": "18143451547623945",
-  "em": "2026-11-14T12:43:41.528Z",
+  "id": "18010654797008126",
+  "em": "2026-12-07T12:43:51.510Z",
   "tipo": "STORIES",
   "hash": "486e6649c4ec903e106b46d556ddf49212aef1a1",
   "tema": "#limpeza-de-piscina",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-aulas.jpg": {
   "id": "18234691882333662",
@@ -1266,5 +1262,13 @@
   "tipo": "STORIES",
   "hash": "06a52f7c6d558e45703e034b9976c136643e27c2",
   "tema": "#passadeira"
+ },
+ "anuncio-g-tecnico-de-celular-202611282242.jpg": {
+  "id": "17921371245548560",
+  "em": "2026-12-07T12:39:41.630Z",
+  "tipo": "FEED",
+  "hash": "a3f6a2aa7fc6950b984ff57c27448f5c742d716b",
+  "tema": "#tecnico-de-celular",
+  "threads": "17959656633275509"
  }
 }
