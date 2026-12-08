@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-08": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -559,12 +560,12 @@
   "vezes": 3
  },
  "story-anuncio-serralheiro.jpg": {
-  "id": "17967297861239352",
-  "em": "2026-11-15T17:08:08.711Z",
+  "id": "17920339917555241",
+  "em": "2026-12-08T17:12:04.397Z",
   "tipo": "STORIES",
   "hash": "4c86516ddf998d5c6157e421c8b433b45fc39424",
   "tema": "#serralheiro",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-mecanico.jpg": {
   "id": "18078015134749937",
@@ -1282,5 +1283,13 @@
   "hash": "90dce73636fc84d168a19956def973403c69aee9",
   "tema": "muse-2026-12-07",
   "threads": "18137547260494943"
+ },
+ "anuncio-g-limpeza-de-piscina-202611302242.jpg": {
+  "id": "18149281444716969",
+  "em": "2026-12-08T17:07:53.110Z",
+  "tipo": "FEED",
+  "hash": "6dca5d32d2f5a7e12c767fbeb2e41e0aa8312e1b",
+  "tema": "#limpeza-de-piscina",
+  "threads": "17922134109549682"
  }
 }
