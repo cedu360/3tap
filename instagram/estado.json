@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1292,5 +1293,20 @@
   "hash": "6dca5d32d2f5a7e12c767fbeb2e41e0aa8312e1b",
   "tema": "#limpeza-de-piscina",
   "threads": "17922134109549682"
+ },
+ "muse-2026-12-08.jpg": {
+  "id": "18085507499534211",
+  "em": "2026-12-08T22:39:08.327Z",
+  "tipo": "FEED",
+  "hash": "b355e460da7b4824046822ec1aca8468af0c38a3",
+  "tema": "muse-2026-12-08",
+  "threads": "18132999595882777"
+ },
+ "story-anuncio-g-automotivo-202612081712.jpg": {
+  "id": "18151867144570861",
+  "em": "2026-12-08T22:43:18.875Z",
+  "tipo": "STORIES",
+  "hash": "f8835c34371e5465ba3e04e2424898feeb377290",
+  "tema": "#automotivo"
  }
 }
