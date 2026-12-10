@@ -144,12 +144,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-09": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-10": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -773,12 +769,13 @@
   "threads": "18090830741277551"
  },
  "anuncio-g-personal-trainer-202611091243.jpg": {
-  "id": "18033585212683257",
-  "em": "2026-11-09T17:09:42.310Z",
+  "id": "18659102212059013",
+  "em": "2026-12-10T12:38:52.081Z",
   "tipo": "FEED",
   "hash": "7a0c8e82cc2365097670be3e0e2c4bcafdfd5c54",
   "tema": "#personal-trainer",
-  "threads": "18106901597370004"
+  "vezes": 2,
+  "threads": "17942583954122187"
  },
  "story-anuncio-g-churrasqueiro-202611091243.jpg": {
   "id": "18148565761580887",
@@ -933,11 +930,12 @@
   "threads": "18017880752894229"
  },
  "story-anuncio-g-marceneiro-202611161712.jpg": {
-  "id": "18136547371747162",
-  "em": "2026-11-17T12:42:18.137Z",
+  "id": "18144466489621729",
+  "em": "2026-12-10T12:43:03.150Z",
   "tipo": "STORIES",
   "hash": "515dc58b5d69296ad7b042aac31567085c6c96bf",
-  "tema": "#marceneiro"
+  "tema": "#marceneiro",
+  "vezes": 2
  },
  "story-anuncio-g-cozinheira-202611152242.jpg": {
   "id": "18018231383972107",
