@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-10": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1319,5 +1320,20 @@
   "hash": "3f61b8e40595a841b72f8252ba46c0eb2a0b1973",
   "tema": "#soldador",
   "threads": "18129455693294137"
+ },
+ "anuncio-g-costureira-202611302242.jpg": {
+  "id": "18159527671533130",
+  "em": "2026-12-10T17:07:56.786Z",
+  "tipo": "FEED",
+  "hash": "d391d5c49c64b7901bdcfec2f29030e3cd512fa8",
+  "tema": "#costureira",
+  "threads": "18133572701307064"
+ },
+ "story-anuncio-g-soldador-202612081712.jpg": {
+  "id": "18478527139141551",
+  "em": "2026-12-10T17:12:07.350Z",
+  "tipo": "STORIES",
+  "hash": "ec570a137a47569583a37e1eff34dc95daba9696",
+  "tema": "#soldador"
  }
 }
