@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1353,5 +1354,20 @@
   "tipo": "STORIES",
   "hash": "5401cdfb459ae264c31098b7919bc841d8322aa2",
   "tema": "#cozinheira"
+ },
+ "muse-2026-12-11.jpg": {
+  "id": "18148564483591211",
+  "em": "2026-12-11T22:39:35.701Z",
+  "tipo": "FEED",
+  "hash": "967487d9131bb5c0b138c1b64bc01ffb63128e6a",
+  "tema": "muse-2026-12-11",
+  "threads": "18102395777111421"
+ },
+ "story-anuncio-g-marido-de-aluguel-202612101712.jpg": {
+  "id": "17983750728173027",
+  "em": "2026-12-11T22:43:47.427Z",
+  "tipo": "STORIES",
+  "hash": "69ead19904055b58feeb3cc858392b30a52b02da",
+  "tema": "#marido-de-aluguel"
  }
 }
