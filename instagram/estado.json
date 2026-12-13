@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1379,5 +1380,20 @@
   "hash": "74c645f762ea5b909cce7b2ebae21e456efee6b9",
   "tema": "#passadeira",
   "threads": "17892290511635287"
+ },
+ "anuncio-g-cozinheira-202612101712.jpg": {
+  "id": "18135778048880083",
+  "em": "2026-12-13T22:38:33.718Z",
+  "tipo": "FEED",
+  "hash": "71a837ee2016b201e5947dbb9a77e3c951a91c28",
+  "tema": "#cozinheira",
+  "threads": "17924069283533199"
+ },
+ "story-anuncio-g-tecnico-de-informatica-202612131713.jpg": {
+  "id": "18066143156542588",
+  "em": "2026-12-13T22:42:46.122Z",
+  "tipo": "STORIES",
+  "hash": "22b320dcbfc8b27ee36eb28abc91be73e7e2b695",
+  "tema": "#tecnico-de-informatica"
  }
 }
