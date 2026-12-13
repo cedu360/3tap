@@ -85,12 +85,12 @@
   "threads": "18381648271209118"
  },
  "story-anuncio-ar.jpg": {
-  "id": "17900628129655022",
-  "em": "2026-11-19T17:11:58.706Z",
+  "id": "17909714568353334",
+  "em": "2026-12-13T12:38:04.099Z",
   "tipo": "STORIES",
   "hash": "f395862d9d63a3a02f84dead52da8ff26a9baed3",
   "tema": "#tecnico-ar-condicionado",
-  "vezes": 3
+  "vezes": 4
  },
  "anuncio-eletricista.jpg": {
   "id": "17960844720270765",
@@ -144,12 +144,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-12": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-13": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
