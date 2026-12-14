@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-14": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -731,12 +732,13 @@
   "threads": "18132355822880735"
  },
  "anuncio-g-marceneiro-202611041712.jpg": {
-  "id": "18342962077275383",
-  "em": "2026-11-08T17:08:50.632Z",
+  "id": "17876911773646342",
+  "em": "2026-12-14T17:09:16.482Z",
   "tipo": "FEED",
   "hash": "d781bc126ea52658ba224b757d7d845b45af0081",
   "tema": "#marceneiro",
-  "threads": "18121415453067961"
+  "vezes": 2,
+  "threads": "17995839501076043"
  },
  "story-anuncio-g-soldador-202611081713.jpg": {
   "id": "18173681374503796",
@@ -990,11 +992,12 @@
   "threads": "18120843665518680"
  },
  "story-anuncio-g-automotivo-202611191712.jpg": {
-  "id": "18171760984470157",
-  "em": "2026-11-20T12:42:47.065Z",
+  "id": "18139524958789813",
+  "em": "2026-12-14T17:13:23.241Z",
   "tipo": "STORIES",
   "hash": "0c38a11c426358508cb88e7fc2c24499d2139cb3",
-  "tema": "#automotivo"
+  "tema": "#automotivo",
+  "vezes": 2
  },
  "anuncio-g-tecnico-de-informatica-202611201242.jpg": {
   "id": "18109758596380042",
