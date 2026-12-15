@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -630,12 +631,12 @@
   "threads": "18137139190665307"
  },
  "story-anuncio-g-marceneiro-202611041712.jpg": {
-  "id": "18120507269593598",
-  "em": "2026-11-21T12:43:25.203Z",
+  "id": "18058073585597779",
+  "em": "2026-12-15T22:42:08.893Z",
   "tipo": "STORIES",
   "hash": "edd5ef3b036360a4ba8a72b6abec9f91ce4e43e5",
   "tema": "#marceneiro",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-g-automotivo-202611041712.jpg": {
   "id": "18054407144819518",
@@ -1409,5 +1410,13 @@
   "tipo": "STORIES",
   "hash": "54c1cc5274ee3bef6de03d3a0df3e07c19e0af8a",
   "tema": "#cabeleireiro"
+ },
+ "muse-2026-12-15.jpg": {
+  "id": "18013784522781788",
+  "em": "2026-12-15T22:37:52.918Z",
+  "tipo": "FEED",
+  "hash": "2b453d7760d953908c2956990572e098b9a43525",
+  "tema": "muse-2026-12-15",
+  "threads": "18177482566459700"
  }
 }
