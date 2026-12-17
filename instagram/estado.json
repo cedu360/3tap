@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1109,11 +1110,12 @@
   "threads": "17967750777233443"
  },
  "story-anuncio-g-babysitter-202611231242.jpg": {
-  "id": "17999218341047762",
-  "em": "2026-11-23T17:12:11.191Z",
+  "id": "17987495994121204",
+  "em": "2026-12-17T22:43:50.678Z",
   "tipo": "STORIES",
   "hash": "81068a9546b2198eeb7a6f4377d02c1ef18d5423",
-  "tema": "#babysitter"
+  "tema": "#babysitter",
+  "vezes": 2
  },
  "anuncio-g-personal-trainer-202611231242.jpg": {
   "id": "18604333138068638",
@@ -1453,5 +1455,13 @@
   "tipo": "STORIES",
   "hash": "88d88ac7ed04846d292dedb25af3c41145e37118",
   "tema": "#serralheiro"
+ },
+ "anuncio-g-marceneiro-202612041242.jpg": {
+  "id": "17952017895362397",
+  "em": "2026-12-17T22:39:40.447Z",
+  "tipo": "FEED",
+  "hash": "09ccbb90a981fb31e45a261df010fee292896fa4",
+  "tema": "#marceneiro",
+  "threads": "18102853580432472"
  }
 }
