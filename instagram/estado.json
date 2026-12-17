@@ -144,12 +144,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-16": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-17": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1079,11 +1075,12 @@
   "vezes": 2
  },
  "story-anuncio-g-passeador-de-caes-202611211243.jpg": {
-  "id": "18094690529222713",
-  "em": "2026-11-22T22:42:39.050Z",
+  "id": "18138768649674077",
+  "em": "2026-12-17T12:43:11.578Z",
   "tipo": "STORIES",
   "hash": "da43d918c4765e42f2f4d0d9fdce85e93a167db6",
-  "tema": "#passeador-de-caes"
+  "tema": "#passeador-de-caes",
+  "vezes": 2
  },
  "anuncio-g-lavagem-de-estofados-202611211243.jpg": {
   "id": "17894062533457079",
@@ -1430,5 +1427,13 @@
   "hash": "73ef22f62525d5c5faecc65b8f2823bcd97e8e6c",
   "tema": "muse-2026-12-16",
   "threads": "17887461300629605"
+ },
+ "anuncio-g-tecnico-de-informatica-202612131713.jpg": {
+  "id": "17898583389435914",
+  "em": "2026-12-17T12:39:00.468Z",
+  "tipo": "FEED",
+  "hash": "988df7bb8e3a267ba5e6a4c3c1115c66c9857dc9",
+  "tema": "#tecnico-de-informatica",
+  "threads": "18108768230172677"
  }
 }
