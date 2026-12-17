@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-17": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1436,5 +1437,20 @@
   "hash": "988df7bb8e3a267ba5e6a4c3c1115c66c9857dc9",
   "tema": "#tecnico-de-informatica",
   "threads": "18108768230172677"
+ },
+ "anuncio-g-churrasqueiro-202612171243.jpg": {
+  "id": "17943971253122536",
+  "em": "2026-12-17T17:09:07.035Z",
+  "tipo": "FEED",
+  "hash": "f1aa53dee80655c2e1edd0134ce0ef834089dcfb",
+  "tema": "#churrasqueiro",
+  "threads": "18120605368835866"
+ },
+ "story-anuncio-g-serralheiro-202612171243.jpg": {
+  "id": "18056490674604052",
+  "em": "2026-12-17T17:13:18.004Z",
+  "tipo": "STORIES",
+  "hash": "88d88ac7ed04846d292dedb25af3c41145e37118",
+  "tema": "#serralheiro"
  }
 }
