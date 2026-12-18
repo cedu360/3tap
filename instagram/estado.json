@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-18": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -875,12 +876,13 @@
   "threads": "18138834616744806"
  },
  "anuncio-g-instalador-202611141243.jpg": {
-  "id": "18250340488310609",
-  "em": "2026-11-14T17:09:37.632Z",
+  "id": "18048110255835471",
+  "em": "2026-12-18T17:08:21.915Z",
   "tipo": "FEED",
   "hash": "a8ff741a6c9a69f8a46cb2d9f45a3899147f4b55",
   "tema": "#instalador",
-  "threads": "18194092477404351"
+  "vezes": 2,
+  "threads": "17995885562862517"
  },
  "story-anuncio-g-garcom-202611141243.jpg": {
   "id": "18115311134523883",
@@ -1468,5 +1470,12 @@
   "tipo": "STORIES",
   "hash": "f2464b165e9571c44472838f405f2e7984274b68",
   "tema": "#mecanico"
+ },
+ "story-anuncio-g-montador-de-moveis-202612172243.jpg": {
+  "id": "18138640120601685",
+  "em": "2026-12-18T17:12:34.098Z",
+  "tipo": "STORIES",
+  "hash": "7d2c36ac953df07631068285b6453d1eda7f6001",
+  "tema": "#montador-de-moveis"
  }
 }
