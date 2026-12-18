@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -936,12 +937,13 @@
   "threads": "17968989234248471"
  },
  "anuncio-g-instalacao-de-tv-202611161712.jpg": {
-  "id": "18135058522789279",
-  "em": "2026-11-17T12:38:06.256Z",
+  "id": "18081551327742954",
+  "em": "2026-12-18T22:38:14.960Z",
   "tipo": "FEED",
   "hash": "3aaff37ecc3b8bf40602c2fec6cc76f6678d5176",
   "tema": "#instalacao-de-tv",
-  "threads": "18017880752894229"
+  "vezes": 2,
+  "threads": "18102187316448142"
  },
  "story-anuncio-g-marceneiro-202611161712.jpg": {
   "id": "18144466489621729",
@@ -1478,5 +1480,12 @@
   "tipo": "STORIES",
   "hash": "7d2c36ac953df07631068285b6453d1eda7f6001",
   "tema": "#montador-de-moveis"
+ },
+ "story-anuncio-g-churrasqueiro-202612171243.jpg": {
+  "id": "18080510324472219",
+  "em": "2026-12-18T22:42:26.905Z",
+  "tipo": "STORIES",
+  "hash": "d61f2f2503e00a83a24c04c1e843c086daec228c",
+  "tema": "#churrasqueiro"
  }
 }
