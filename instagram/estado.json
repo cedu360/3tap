@@ -144,12 +144,8 @@
   "vezes": 3
  },
  "_turnos": {
-  "2026-12-18": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-19": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -665,12 +661,12 @@
   "threads": "17897595957435168"
  },
  "story-anuncio-g-cozinheira-202611051243.jpg": {
-  "id": "18381109678211066",
-  "em": "2026-11-23T22:43:20.100Z",
+  "id": "18093414290292320",
+  "em": "2026-12-19T12:39:11.231Z",
   "tipo": "STORIES",
   "hash": "7cff5f7a5f37f245c7595b557e0b6db17f4e4e98",
   "tema": "#cozinheira",
-  "vezes": 2
+  "vezes": 3
  },
  "reel-voz-video.mp4": {
   "id": "18116701442229028",
