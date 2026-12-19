@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-19": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -967,12 +968,13 @@
   "vezes": 2
  },
  "anuncio-g-babysitter-202611112242.jpg": {
-  "id": "18112489295237242",
-  "em": "2026-11-19T17:07:47.500Z",
+  "id": "18083279531744083",
+  "em": "2026-12-19T17:09:43.884Z",
   "tipo": "FEED",
   "hash": "3e2e9f8d8d802fd9b200e2ad41bb2fedc11388ac",
   "tema": "#babysitter",
-  "threads": "18115505273601979"
+  "vezes": 2,
+  "threads": "18114736952636013"
  },
  "anuncio-g-soldador-202611121712.jpg": {
   "id": "18101582567547718",
@@ -1134,11 +1136,12 @@
   "threads": "18339253960263768"
  },
  "story-anuncio-g-fotografo-202611232243.jpg": {
-  "id": "18139673887730403",
-  "em": "2026-11-24T12:44:00.603Z",
+  "id": "18139289530778636",
+  "em": "2026-12-19T17:13:54.176Z",
   "tipo": "STORIES",
   "hash": "1a52daf497543f1df84a008ca0bf90246051a3e5",
-  "tema": "#fotografo"
+  "tema": "#fotografo",
+  "vezes": 2
  },
  "story-anuncio-g-personal-trainer-202611231242.jpg": {
   "id": "18030175328924079",
