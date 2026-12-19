@@ -119,12 +119,12 @@
   "threads": "18123207059068202"
  },
  "story-anuncio-manicure.jpg": {
-  "id": "17887101231526628",
-  "em": "2026-11-24T17:12:26.094Z",
+  "id": "18118979840611828",
+  "em": "2026-12-19T22:44:09.298Z",
   "tipo": "STORIES",
   "hash": "dd05a12781e342d873b19cc155031979732ce9f9",
   "tema": "#manicure",
-  "vezes": 3
+  "vezes": 4
  },
  "canva/dica-torneira.jpg": {
   "id": "18121727476998084",
@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1488,5 +1489,13 @@
   "tipo": "STORIES",
   "hash": "d61f2f2503e00a83a24c04c1e843c086daec228c",
   "tema": "#churrasqueiro"
+ },
+ "muse-2026-12-19.jpg": {
+  "id": "18106738487418246",
+  "em": "2026-12-19T22:39:57.863Z",
+  "tipo": "FEED",
+  "hash": "9a3344948f88637db4bd97336aa683a591ac02e1",
+  "tema": "muse-2026-12-19",
+  "threads": "18140785048735430"
  }
 }
