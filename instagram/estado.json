@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1037,12 +1038,13 @@
   "threads": "18084357869348016"
  },
  "anuncio-g-passeador-de-caes-202611211243.jpg": {
-  "id": "18140661520631344",
-  "em": "2026-11-21T17:09:36.194Z",
+  "id": "18089411543356654",
+  "em": "2026-12-21T22:39:26.511Z",
   "tipo": "FEED",
   "hash": "8937d3d41f791999fc216cf05266b18c25588fff",
   "tema": "#passeador-de-caes",
-  "threads": "18195836515408398"
+  "vezes": 2,
+  "threads": "18124885498982082"
  },
  "story-anuncio-g-tecnico-de-informatica-202611201242.jpg": {
   "id": "18406331971164667",
@@ -1181,11 +1183,12 @@
   "vezes": 2
  },
  "story-anuncio-g-garcom-202611251712.jpg": {
-  "id": "18648804982019886",
-  "em": "2026-11-26T12:42:11.592Z",
+  "id": "17921911302473277",
+  "em": "2026-12-21T22:43:40.310Z",
   "tipo": "STORIES",
   "hash": "927f0611bb9a3b4b7b750ab6b579058bb35b58f1",
-  "tema": "#garcom"
+  "tema": "#garcom",
+  "vezes": 2
  },
  "anuncio-g-automotivo-202611191712.jpg": {
   "id": "18229000507339454",
