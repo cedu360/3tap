@@ -1988,5 +1988,35 @@
   "tema": "#montador-de-moveis",
   "aprovado": true,
   "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-cuidador-de-idosos-202612232244.jpg",
+  "legenda": "Idoso sozinho? Resolve em 3 toques.\n\n✅ Cuidador perto de casa\n✅ Preço antes de fechar\n✅ Pagamento protegido\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#CuidadorDeIdosos #3Tap #ClicouChegou",
+  "tema": "#cuidador-de-idosos",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-cuidador-de-idosos-202612232244.jpg",
+  "tema": "#cuidador-de-idosos",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-vidraceiro-202612232244.jpg",
+  "legenda": "Vidro quebrou? Resolve em 3 toques.\n\n✅ Profissionais perto\n✅ Preço rápido\n✅ Contato direto\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#Vidraceiro #3Tap #ClicouChegou",
+  "tema": "#vidraceiro",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-vidraceiro-202612232244.jpg",
+  "tema": "#vidraceiro",
+  "aprovado": true,
+  "gerado": "banco"
  }
 ]
