@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-22": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-23": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -717,12 +713,12 @@
   "threads": "17867759625695143"
  },
  "story-anuncio-g-garcom-202611051243.jpg": {
-  "id": "18031670828871021",
-  "em": "2026-11-27T17:13:37.630Z",
+  "id": "18038260805858307",
+  "em": "2026-12-23T12:43:18.292Z",
   "tipo": "STORIES",
   "hash": "08629e65a4b96b39e4b77e9c69e3ee77301abf3b",
   "tema": "#garcom",
-  "vezes": 2
+  "vezes": 3
  },
  "reel-voz-prestador.mp4": {
   "id": "18142874158731566",
@@ -1098,12 +1094,13 @@
   "vezes": 2
  },
  "anuncio-g-lavagem-de-estofados-202611211243.jpg": {
-  "id": "17894062533457079",
-  "em": "2026-11-23T12:38:36.009Z",
+  "id": "17984142341925210",
+  "em": "2026-12-23T12:39:05.735Z",
   "tipo": "FEED",
   "hash": "2cde89d38c508479f661b512a36bc815a5da7ca3",
   "tema": "#lavagem-de-estofados",
-  "threads": "17903962701387107"
+  "vezes": 2,
+  "threads": "18124757020991114"
  },
  "story-anuncio-g-churrasqueiro-202611212242.jpg": {
   "id": "18020905313753276",
