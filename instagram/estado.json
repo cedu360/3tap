@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-23": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1112,12 +1113,13 @@
   "vezes": 2
  },
  "anuncio-g-vidraceiro-202611212242.jpg": {
-  "id": "17914609821666138",
-  "em": "2026-11-23T17:08:00.707Z",
+  "id": "18105007790410181",
+  "em": "2026-12-23T17:08:58.086Z",
   "tipo": "FEED",
   "hash": "e007f17518c86d0932ed745622dc0eef114507dd",
   "tema": "#vidraceiro",
-  "threads": "17967750777233443"
+  "vezes": 2,
+  "threads": "18134171281867605"
  },
  "story-anuncio-g-babysitter-202611231242.jpg": {
   "id": "17987495994121204",
@@ -1216,11 +1218,12 @@
   "threads": "18138408532678990"
  },
  "story-anuncio-g-instalador-202611271713.jpg": {
-  "id": "18002431110048601",
-  "em": "2026-11-27T22:44:04.728Z",
+  "id": "18420549673094122",
+  "em": "2026-12-23T17:13:09.901Z",
   "tipo": "STORIES",
   "hash": "492a62ad8a424f548e9475503a6e37f98b0e1a17",
-  "tema": "#instalador"
+  "tema": "#instalador",
+  "vezes": 2
  },
  "anuncio-g-garcom-202611251712.jpg": {
   "id": "17919655737552869",
