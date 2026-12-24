@@ -50,13 +50,13 @@
   "tema": "#limpeza"
  },
  "anuncio-encanador.jpg": {
-  "id": "18122744287974737",
-  "em": "2026-11-22T22:38:27.786Z",
+  "id": "18169143913494796",
+  "em": "2026-12-24T22:39:08.219Z",
   "tipo": "FEED",
   "hash": "aedf6e5ac314f428be127ffd8ba564b3e199fc63",
   "tema": "#encanador",
-  "vezes": 2,
-  "threads": "17999695020024054"
+  "vezes": 3,
+  "threads": "18187579777428229"
  },
  "story-anuncio-prestador.jpg": {
   "id": "18229844704340604",
@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1543,5 +1544,12 @@
   "tipo": "STORIES",
   "hash": "df0f3e65d08bfc3b3b5b8a6c22f6488222124d84",
   "tema": "#cuidador-de-idosos"
+ },
+ "story-anuncio-g-vidraceiro-202612232244.jpg": {
+  "id": "17899263522438691",
+  "em": "2026-12-24T22:43:19.408Z",
+  "tipo": "STORIES",
+  "hash": "f6501d25a28b3e44ae8791e22115cf1019977e96",
+  "tema": "#vidraceiro"
  }
 }
