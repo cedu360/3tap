@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-23": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-24": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1528,5 +1524,20 @@
   "hash": "e08f4c98ba9b49dc74a5b2833600fad8af35aa3b",
   "tema": "#cabeleireiro",
   "threads": "18137815640482916"
+ },
+ "anuncio-g-serralheiro-202612171243.jpg": {
+  "id": "18446143636198347",
+  "em": "2026-12-24T12:39:31.468Z",
+  "tipo": "FEED",
+  "hash": "ce72e1a0abc1833692d7bcef27e6437c99d0685f",
+  "tema": "#serralheiro",
+  "threads": "17971219929251470"
+ },
+ "story-anuncio-g-cuidador-de-idosos-202612232244.jpg": {
+  "id": "17897536047454549",
+  "em": "2026-12-24T12:43:49.297Z",
+  "tipo": "STORIES",
+  "hash": "df0f3e65d08bfc3b3b5b8a6c22f6488222124d84",
+  "tema": "#cuidador-de-idosos"
  }
 }
