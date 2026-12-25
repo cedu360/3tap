@@ -147,7 +147,8 @@
   "2026-12-25": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -189,13 +190,13 @@
   "threads": "18022059998970523"
  },
  "reel-rw-ar.mp4": {
-  "id": "17896048836444462",
-  "em": "2026-11-25T14:49:39.559Z",
+  "id": "18119673482213908",
+  "em": "2026-12-25T19:50:17.553Z",
   "tipo": "REELS",
   "hash": "aa52a95808a2af124ebc877f8176ce7cc229e924",
   "tema": "#arcondicionado",
-  "vezes": 2,
-  "threads": "18124905064740449"
+  "vezes": 3,
+  "threads": "18134918986693817"
  },
  "anuncio-ar.jpg": {
   "id": "18100285184477937",
