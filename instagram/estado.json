@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-25": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1243,11 +1244,12 @@
   "threads": "18128644580474251"
  },
  "story-anuncio-g-instalacao-de-tv-202611271713.jpg": {
-  "id": "17891660181622942",
-  "em": "2026-11-29T12:42:20.902Z",
+  "id": "18125562322958103",
+  "em": "2026-12-25T17:13:39.647Z",
   "tipo": "STORIES",
   "hash": "3510ab1afac53977dd70e58e13a0162ffb491515",
-  "tema": "#instalacao-de-tv"
+  "tema": "#instalacao-de-tv",
+  "vezes": 2
  },
  "story-anuncio-g-desentupidor-202611282242.jpg": {
   "id": "18063245753560720",
@@ -1549,5 +1551,13 @@
   "tipo": "STORIES",
   "hash": "f6501d25a28b3e44ae8791e22115cf1019977e96",
   "tema": "#vidraceiro"
+ },
+ "anuncio-g-cuidador-de-idosos-202612232244.jpg": {
+  "id": "17906664012608058",
+  "em": "2026-12-25T17:09:28.349Z",
+  "tipo": "FEED",
+  "hash": "8619b7bff49817bae68de93a871b3088db059d2a",
+  "tema": "#cuidador-de-idosos",
+  "threads": "18111356933342430"
  }
 }
