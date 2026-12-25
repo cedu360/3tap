@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-24": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-25": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -743,12 +739,12 @@
   "threads": "17995839501076043"
  },
  "story-anuncio-g-soldador-202611081713.jpg": {
-  "id": "18173681374503796",
-  "em": "2026-11-28T22:42:08.577Z",
+  "id": "17953392483363482",
+  "em": "2026-12-25T12:42:37.993Z",
   "tipo": "STORIES",
   "hash": "fabf8b4aceb90607ac6fb56240b25d1f126a749c",
   "tema": "#soldador",
-  "vezes": 2
+  "vezes": 3
  },
  "anuncio-g-instalador-202611031714.jpg": {
   "id": "18137487679839944",
@@ -1133,12 +1129,13 @@
   "vezes": 2
  },
  "anuncio-g-personal-trainer-202611231242.jpg": {
-  "id": "18604333138068638",
-  "em": "2026-11-23T22:39:14.851Z",
+  "id": "18125024993100888",
+  "em": "2026-12-25T12:38:26.713Z",
   "tipo": "FEED",
   "hash": "5a21c4fbf9601bdb7e662792b8498a1ca5577612",
   "tema": "#personal-trainer",
-  "threads": "17918616441510165"
+  "vezes": 2,
+  "threads": "18199395565400374"
  },
  "anuncio-g-aulas-particulares-202611232243.jpg": {
   "id": "17891597370476222",
