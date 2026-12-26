@@ -76,13 +76,13 @@
   "threads": "18064936586549414"
  },
  "anuncio-montador.jpg": {
-  "id": "18109068158305840",
-  "em": "2026-11-24T17:08:11.397Z",
+  "id": "18658799800051142",
+  "em": "2026-12-26T12:38:21.869Z",
   "tipo": "FEED",
   "hash": "617419fad4b696e7279ab202c9f9ca54caae4938",
   "tema": "#montador-de-moveis",
-  "vezes": 2,
-  "threads": "18381648271209118"
+  "vezes": 3,
+  "threads": "18101024852550133"
  },
  "story-anuncio-ar.jpg": {
   "id": "17909714568353334",
@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-25": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-26": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1569,5 +1565,12 @@
   "tipo": "STORIES",
   "hash": "cc871507f51373a2f87f544efdf9801f3a5b39aa",
   "tema": "#lavagem-de-carro"
+ },
+ "story-anuncio-g-babysitter-202612251713.jpg": {
+  "id": "18139091452895025",
+  "em": "2026-12-26T12:42:33.497Z",
+  "tipo": "STORIES",
+  "hash": "8e7f1ce76944108167daa87948452d1b1717897c",
+  "tema": "#babysitter"
  }
 }
