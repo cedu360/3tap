@@ -145,7 +145,8 @@
  },
  "_turnos": {
   "2026-12-27": [
-   "manha"
+   "manha",
+   "reel1"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -258,13 +259,13 @@
   "vezes": 4
  },
  "reel-rw-montador.mp4": {
-  "id": "17907920478601289",
-  "em": "2026-11-26T19:48:45.143Z",
+  "id": "18105331121536786",
+  "em": "2026-12-27T14:49:45.569Z",
   "tipo": "REELS",
   "hash": "ebdd567b0cea93c9e73f40ca52ac506fa4f47540",
   "tema": "#montadordemóveis",
-  "vezes": 2,
-  "threads": "18040587710900742"
+  "vezes": 3,
+  "threads": "18004003164105823"
  },
  "anuncio-frete.jpg": {
   "id": "17949780177362456",
