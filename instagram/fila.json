@@ -2048,5 +2048,35 @@
   "tema": "#babysitter",
   "aprovado": true,
   "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-passeador-de-caes-202612272243.jpg",
+  "legenda": "Cachorro sozinho? Resolve em 3 toques.\n\n✅ Passeadores perto\n✅ Preço combinado\n✅ Agenda flexível\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#PasseadorDeCaes #3Tap #ClicouChegou",
+  "tema": "#passeador-de-caes",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-passeador-de-caes-202612272243.jpg",
+  "tema": "#passeador-de-caes",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-frete-e-carreto-202612272243.jpg",
+  "legenda": "Móvel novo? Resolve em 3 toques.\n\n✅ Frete perto de você\n✅ Orçamento direto\n✅ Agendamento rápido\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#Frete #3Tap #ClicouChegou",
+  "tema": "#frete-e-carreto",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-frete-e-carreto-202612272243.jpg",
+  "tema": "#frete-e-carreto",
+  "aprovado": true,
+  "gerado": "banco"
  }
 ]

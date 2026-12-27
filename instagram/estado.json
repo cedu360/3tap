@@ -148,7 +148,8 @@
    "manha",
    "reel1",
    "tarde",
-   "reel2"
+   "reel2",
+   "noite"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1279,11 +1280,12 @@
   "threads": "18125119357986548"
  },
  "story-anuncio-g-costureira-202611302242.jpg": {
-  "id": "18150461167565662",
-  "em": "2026-12-01T12:42:07.740Z",
+  "id": "18047388086845017",
+  "em": "2026-12-27T22:43:05.046Z",
   "tipo": "STORIES",
   "hash": "3431f8d0c7fdfa3aaa17725461a9f2f98ac7588c",
-  "tema": "#costureira"
+  "tema": "#costureira",
+  "vezes": 2
  },
  "story-anuncio-g-limpeza-de-piscina-202611302242.jpg": {
   "id": "18102921554386649",
@@ -1586,5 +1588,13 @@
   "hash": "9e2453e922e31d4c1871685c70145e579d8519a5",
   "tema": "#babysitter",
   "threads": "18120912656151331"
+ },
+ "anuncio-g-vidraceiro-202612232244.jpg": {
+  "id": "17950509861392110",
+  "em": "2026-12-27T22:38:52.934Z",
+  "tipo": "FEED",
+  "hash": "b87921a0a2a5b4bb73e419e75d2a69ebcffc8c18",
+  "tema": "#vidraceiro",
+  "threads": "18007084752033630"
  }
 }
