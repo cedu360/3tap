@@ -147,7 +147,8 @@
   "2026-12-27": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -367,13 +368,13 @@
   "threads": "17978633655156770"
  },
  "reel-rw-pedreiro.mp4": {
-  "id": "18123309629587341",
-  "em": "2026-11-27T14:49:26.366Z",
+  "id": "18135438035483877",
+  "em": "2026-12-27T19:49:49.671Z",
   "tipo": "REELS",
   "hash": "d6ad62c05f968817fa55cab265749204442ae867",
   "tema": "#pedreiro",
-  "vezes": 2,
-  "threads": "17920018539514812"
+  "vezes": 3,
+  "threads": "18388748890212040"
  },
  "story-anuncio-marido.jpg": {
   "id": "18114414701626485",
