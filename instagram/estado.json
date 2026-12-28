@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-28": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1197,12 +1198,13 @@
   "vezes": 2
  },
  "anuncio-g-automotivo-202611191712.jpg": {
-  "id": "18229000507339454",
-  "em": "2026-11-26T17:09:30.324Z",
+  "id": "18029841248929136",
+  "em": "2026-12-28T17:09:05.907Z",
   "tipo": "FEED",
   "hash": "9dcbdba17e918d7c53bd54f9051f9e13f4eaf2d1",
   "tema": "#automotivo",
-  "threads": "18461891152193775"
+  "vezes": 2,
+  "threads": "18134572993915577"
  },
  "anuncio-g-babysitter-202611231242.jpg": {
   "id": "18102285944093348",
@@ -1600,5 +1602,12 @@
   "tipo": "STORIES",
   "hash": "56763ea1d2f690cdac343e2d12a43beb4ee59224",
   "tema": "#passeador-de-caes"
+ },
+ "story-anuncio-g-frete-e-carreto-202612272243.jpg": {
+  "id": "17931585168202852",
+  "em": "2026-12-28T17:13:17.548Z",
+  "tipo": "STORIES",
+  "hash": "0e55b93907569859ab54bf3c9cb5b4d9c75890c6",
+  "tema": "#frete-e-carreto"
  }
 }
