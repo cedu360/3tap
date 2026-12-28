@@ -147,7 +147,8 @@
   "2026-12-28": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -304,13 +305,13 @@
   "threads": "17914987311305069"
  },
  "reel-rw-encanador.mp4": {
-  "id": "18130036786986254",
-  "em": "2026-11-28T14:49:31.776Z",
+  "id": "17961297405028901",
+  "em": "2026-12-28T19:50:21.785Z",
   "tipo": "REELS",
   "hash": "9f9d7b5569fd840635bc0ea34869a51e64903f17",
   "tema": "#encanador",
-  "vezes": 2,
-  "threads": "18111167210308993"
+  "vezes": 3,
+  "threads": "18383016763213103"
  },
  "canva/antes-depois-jardim.jpg": {
   "id": "18055195238815924",
