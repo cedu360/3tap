@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-27": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-28": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -201,13 +197,13 @@
   "threads": "18134918986693817"
  },
  "anuncio-ar.jpg": {
-  "id": "18100285184477937",
-  "em": "2026-11-26T12:37:55.097Z",
+  "id": "17918195052483795",
+  "em": "2026-12-28T12:39:32.764Z",
   "tipo": "FEED",
   "hash": "9af317fcc7e45285fb4414bee896d6dd008922df",
   "tema": "#tecnico-ar-condicionado",
-  "vezes": 2,
-  "threads": "18122477341963066"
+  "vezes": 3,
+  "threads": "17966616432325089"
  },
  "anuncio-manicure.jpg": {
   "id": "18502397689100150",
@@ -1596,5 +1592,12 @@
   "hash": "b87921a0a2a5b4bb73e419e75d2a69ebcffc8c18",
   "tema": "#vidraceiro",
   "threads": "18007084752033630"
+ },
+ "story-anuncio-g-passeador-de-caes-202612272243.jpg": {
+  "id": "18091570262320227",
+  "em": "2026-12-28T12:43:49.443Z",
+  "tipo": "STORIES",
+  "hash": "56763ea1d2f690cdac343e2d12a43beb4ee59224",
+  "tema": "#passeador-de-caes"
  }
 }
