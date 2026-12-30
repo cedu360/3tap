@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-30": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -417,12 +418,12 @@
   "threads": "18131242228895063"
  },
  "story-anuncio-desentupidor.jpg": {
-  "id": "18135890179809043",
-  "em": "2026-12-02T22:41:52.252Z",
+  "id": "18062696147804472",
+  "em": "2026-12-30T17:12:06.093Z",
   "tipo": "STORIES",
   "hash": "a45af1696f2d2a5f6b848ae46485b44258fcc2ce",
   "tema": "#desentupidor",
-  "vezes": 3
+  "vezes": 4
  },
  "anuncio-cuidador.jpg": {
   "id": "18105053414405348",
@@ -1216,12 +1217,13 @@
   "threads": "18115007033569472"
  },
  "anuncio-g-instalacao-de-tv-202611271713.jpg": {
-  "id": "18145954342613163",
-  "em": "2026-11-27T22:39:46.565Z",
+  "id": "18209494684330914",
+  "em": "2026-12-30T17:07:56.059Z",
   "tipo": "FEED",
   "hash": "dc66314b4fd6d288b6dafa0e3b6f9445c77ed1dc",
   "tema": "#instalacao-de-tv",
-  "threads": "18138408532678990"
+  "vezes": 2,
+  "threads": "18225269452356129"
  },
  "story-anuncio-g-instalador-202611271713.jpg": {
   "id": "18420549673094122",
