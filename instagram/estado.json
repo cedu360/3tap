@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-29": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-30": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -403,12 +399,12 @@
   "vezes": 4
  },
  "story-anuncio-jardineiro.jpg": {
-  "id": "18094459937306659",
-  "em": "2026-12-02T17:12:41.584Z",
+  "id": "18189442600426975",
+  "em": "2026-12-30T12:42:13.661Z",
   "tipo": "STORIES",
   "hash": "941c0fe7f883875f34326fd64b34fcffb94b43b1",
   "tema": "#jardineiro",
-  "vezes": 3
+  "vezes": 4
  },
  "anuncio-dedetizacao.jpg": {
   "id": "18257032249311583",
@@ -1210,12 +1206,13 @@
   "threads": "18134572993915577"
  },
  "anuncio-g-babysitter-202611231242.jpg": {
-  "id": "18102285944093348",
-  "em": "2026-11-27T17:09:23.252Z",
+  "id": "18134649967909610",
+  "em": "2026-12-30T12:38:02.167Z",
   "tipo": "FEED",
   "hash": "0099f335e33e24dfcee59aa7fcbc5106e2d60766",
   "tema": "#babysitter",
-  "threads": "17998974981101082"
+  "vezes": 2,
+  "threads": "18115007033569472"
  },
  "anuncio-g-instalacao-de-tv-202611271713.jpg": {
   "id": "18145954342613163",
