@@ -2078,5 +2078,35 @@
   "tema": "#frete-e-carreto",
   "aprovado": true,
   "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-personal-trainer-202612302243.jpg",
+  "legenda": "Preguiça da academia? Resolve em 3 toques.\n\n✅ Treino perto de você\n✅ Profissionais locais\n✅ Agendamento rápido\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#PersonalTrainer #3Tap #ClicouChegou",
+  "tema": "#personal-trainer",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-personal-trainer-202612302243.jpg",
+  "tema": "#personal-trainer",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-limpeza-202612302243.jpg",
+  "legenda": "Casa bagunçada? Resolve em 3 toques.\n\n✅ Diaristas perto de você\n✅ Negocie direto no chat\n✅ Pagamento seguro\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#Diarista #3Tap #ClicouChegou",
+  "tema": "#limpeza",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-limpeza-202612302243.jpg",
+  "tema": "#limpeza",
+  "aprovado": true,
+  "gerado": "banco"
  }
 ]
