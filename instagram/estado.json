@@ -146,7 +146,8 @@
  "_turnos": {
   "2026-12-31": [
    "manha",
-   "reel1"
+   "reel1",
+   "tarde"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -277,13 +278,13 @@
   "threads": "17973332051963358"
  },
  "anuncio-marido.jpg": {
-  "id": "18098760233679095",
-  "em": "2026-11-28T17:08:26.608Z",
+  "id": "17928087735259906",
+  "em": "2026-12-31T17:08:20.404Z",
   "tipo": "FEED",
   "hash": "f6dc558595d1a996673bbbac8c45f173fd37c571",
   "tema": "#marido-de-aluguel",
-  "vezes": 2,
-  "threads": "18095225708676924"
+  "vezes": 3,
+  "threads": "17947513401099244"
  },
  "story-anuncio-frete.jpg": {
   "id": "18032786255698883",
@@ -451,12 +452,12 @@
   "threads": "18104484686417225"
  },
  "story-anuncio-informatica.jpg": {
-  "id": "18097690877189200",
-  "em": "2026-12-03T22:43:16.372Z",
+  "id": "18126164500967201",
+  "em": "2026-12-31T17:12:26.688Z",
   "tipo": "STORIES",
   "hash": "35938b520d08b4da1ed3933d0fa147036e68fed0",
   "tema": "#tecnico-de-informatica",
-  "vezes": 3
+  "vezes": 4
  },
  "anuncio-cabeleireiro.jpg": {
   "id": "18138847717670551",
