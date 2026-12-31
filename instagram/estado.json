@@ -147,7 +147,8 @@
   "2026-12-31": [
    "manha",
    "reel1",
-   "tarde"
+   "tarde",
+   "reel2"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -181,13 +182,13 @@
   "vezes": 4
  },
  "reel-rw-prestador.mp4": {
-  "id": "17875689000644018",
-  "em": "2026-12-01T14:48:35.374Z",
+  "id": "17916780093311013",
+  "em": "2026-12-31T19:50:22.271Z",
   "tipo": "REELS",
   "hash": "24d91450b6c92f1619da30cef124b503abefa8c9",
   "tema": "#prestador",
-  "vezes": 2,
-  "threads": "18022059998970523"
+  "vezes": 3,
+  "threads": "18118633004267978"
  },
  "reel-rw-ar.mp4": {
   "id": "18119673482213908",
