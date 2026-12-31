@@ -144,12 +144,8 @@
   "vezes": 4
  },
  "_turnos": {
-  "2026-12-30": [
-   "manha",
-   "reel1",
-   "tarde",
-   "reel2",
-   "noite"
+  "2026-12-31": [
+   "manha"
   ]
  },
  "reel-rw-eletricista.mp4": {
@@ -1631,5 +1627,20 @@
   "hash": "3b7cd7ff135eb6299848636b6a06de9da9f82461",
   "tema": "#mecanico",
   "threads": "17906726556610706"
+ },
+ "anuncio-g-lavagem-de-carro-202612251713.jpg": {
+  "id": "18077247224498591",
+  "em": "2026-12-31T12:39:19.861Z",
+  "tipo": "FEED",
+  "hash": "f0ecbab3dc77dd5753653737c92111d67bbc732d",
+  "tema": "#lavagem-de-carro",
+  "threads": "18277590973307521"
+ },
+ "story-anuncio-g-limpeza-202612302243.jpg": {
+  "id": "18265149715308217",
+  "em": "2026-12-31T12:43:31.384Z",
+  "tipo": "STORIES",
+  "hash": "6aec15eee7f70010027d6b968070ee65753018e6",
+  "tema": "#limpeza"
  }
 }
