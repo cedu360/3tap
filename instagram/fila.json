@@ -2108,5 +2108,35 @@
   "tema": "#limpeza",
   "aprovado": true,
   "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-fotografo-202701011242.jpg",
+  "legenda": "Ensaio de última hora? Resolve em 3 toques.\n\n✅ Fotógrafos perto\n✅ Negociação direta\n✅ Resposta rápida\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#Fotografo #3Tap #ClicouChegou",
+  "tema": "#fotografo",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-fotografo-202701011242.jpg",
+  "tema": "#fotografo",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "FEED",
+  "arquivo": "anuncio-g-tecnico-ar-condicionado-202701011242.jpg",
+  "legenda": "Calor insuportável? Resolve em 3 toques.\n\n✅ Técnico perto de você\n✅ Atendimento rápido\n✅ Praticidade no dia\n\n👉 Acesse grátis: link na bio ou 3tapbrasil.com\n\n#ArCondicionado #3Tap #ClicouChegou",
+  "tema": "#tecnico-ar-condicionado",
+  "aprovado": true,
+  "gerado": "banco"
+ },
+ {
+  "tipo": "STORIES",
+  "arquivo": "story-anuncio-g-tecnico-ar-condicionado-202701011242.jpg",
+  "tema": "#tecnico-ar-condicionado",
+  "aprovado": true,
+  "gerado": "banco"
  }
 ]
